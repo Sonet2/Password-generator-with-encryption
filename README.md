@@ -147,11 +147,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## Author
 
-Created with ❤️ by [Your Name]
-
-## Support
-
-If you encounter issues, please open an [Issue](https://github.com/yourusername/password-generator-encryptor/issues) on GitHub.
+Created by Janek
 
 ---
 
